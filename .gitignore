@@ -1,0 +1,20 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Gerados ao rodar o experimento (o injetor e o pipeline recriam)
+codigo/dados/entrada/
+codigo/dados/bruto/
+
+# Arquivos auxiliares do LaTeX
+artigo/*.aux
+artigo/*.log
+artigo/*.out
+artigo/log.txt
+
+# Material de referência da disciplina (modelos e enunciado)
+referencia/
+
+# Fonte LaTeX do artigo (vai só o PDF)
+*.tex

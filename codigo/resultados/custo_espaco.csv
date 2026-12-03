@@ -1,0 +1,7 @@
+tabela,grupo,linhas,bytes
+etl_fonte,controle,2,81920
+etl_execucao,controle,10,81920
+etl_rejeicao,controle,2425,589824
+etl_qualidade_coluna,controle,121,73728
+inmet_horario,destino,57469,10649600
+bcb_selic,destino,1339,245760

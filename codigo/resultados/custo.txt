@@ -1,0 +1,21 @@
+﻿repetiþÒo 1 concluÝda
+repetiþÒo 2 concluÝda
+repetiþÒo 3 concluÝda
+repetiþÒo 4 concluÝda
+repetiþÒo 5 concluÝda
+repetiþÒo 6 concluÝda
+repetiþÒo 7 concluÝda
+repetiþÒo 8 concluÝda
+repetiþÒo 9 concluÝda
+repetiþÒo 10 concluÝda
+
+Tempo total das 10 execuþ§es (10 repetiþ§es)
+  com registro: mÚdia   6583.2 ms  mediana   5563.7 ms
+  sem registro: mÚdia   4845.3 ms  mediana   4597.5 ms
+  acrÚscimo   : +21.0% (pela mediana)
+
+Espaþo
+  tabelas de controle :    808.0 KiB
+  tabelas de destino  :  10640.0 KiB  (id_execucao ocupa 229.7 KiB)
+  respostas brutas API:     53.4 KiB
+  controle / destino  : 7.6%

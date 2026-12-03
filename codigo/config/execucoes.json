@@ -1,0 +1,12 @@
+[
+  {"rotulo": "E01", "fonte": "INMET_A409", "arquivo": "INMET_NE_SE_A409_ARACAJU_01-01-2020_A_31-12-2020.CSV"},
+  {"rotulo": "E02", "fonte": "INMET_A409", "arquivo": "INMET_NE_SE_A409_ARACAJU_01-01-2021_A_31-12-2021.CSV"},
+  {"rotulo": "E03", "fonte": "INMET_A409", "arquivo": "INMET_NE_SE_A409_ARACAJU_01-01-2022_A_31-12-2022.CSV"},
+  {"rotulo": "E04", "fonte": "INMET_A409", "arquivo": "INMET_NE_SE_A409_ARACAJU_01-01-2023_A_31-12-2023.CSV"},
+  {"rotulo": "E05", "fonte": "INMET_A409", "arquivo": "INMET_NE_SE_A409_ARACAJU_01-01-2024_A_31-12-2024.CSV"},
+  {"rotulo": "E06", "fonte": "INMET_A409", "arquivo": "INMET_NE_SE_A409_ARACAJU_01-01-2025_A_31-12-2025.CSV"},
+  {"rotulo": "E07", "fonte": "INMET_A409", "arquivo": "INMET_NE_SE_A409_ARACAJU_01-01-2026_A_31-10-2026.CSV"},
+  {"rotulo": "E08", "fonte": "BCB_SGS_432", "dataInicial": "01/01/2020", "dataFinal": "31/12/2021"},
+  {"rotulo": "E09", "fonte": "BCB_SGS_432", "dataInicial": "01/07/2021", "dataFinal": "31/12/2023"},
+  {"rotulo": "E10", "fonte": "BCB_SGS_432", "dataInicial": "01/01/2014", "dataFinal": "31/10/2026"}
+]

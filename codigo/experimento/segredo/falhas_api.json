@@ -1,0 +1,9 @@
+{
+  "E08": [
+    {"tentativa": 1, "tipo": "virgula_decimal", "de": "01/03/2021", "ate": "30/06/2021"}
+  ],
+  "E09": [
+    {"tentativa": 1, "tipo": "timeout"},
+    {"tentativa": 2, "tipo": "cortar_apos", "data": "30/06/2023"}
+  ]
+}

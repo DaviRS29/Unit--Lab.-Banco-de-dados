@@ -1,0 +1,26 @@
+[
+  {
+    "codigo": "INMET_A409",
+    "descricao": "INMET, estação meteorológica automática A409, Aracaju/SE (dados horários)",
+    "tipo_extracao": "arquivo_csv",
+    "url": "https://portal.inmet.gov.br/dadoshistoricos",
+    "granularidade": "hora",
+    "parametros": {
+      "estacao": "ARACAJU",
+      "codigo": "A409",
+      "uf": "SE",
+      "latitude": "-10,9525",
+      "longitude": "-37,05444444"
+    }
+  },
+  {
+    "codigo": "BCB_SGS_432",
+    "descricao": "Banco Central do Brasil, SGS série 432: meta Selic definida pelo Copom (% a.a., diária)",
+    "tipo_extracao": "api_json",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados",
+    "granularidade": "dia",
+    "parametros": {
+      "serie": "432"
+    }
+  }
+]

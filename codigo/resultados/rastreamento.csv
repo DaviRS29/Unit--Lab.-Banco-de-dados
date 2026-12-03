@@ -1,0 +1,11 @@
+sintoma,seg_sem,acerto_sem,seg_com,acerto_com,reducao_pct
+S01,728.0,sim/sim,180.0,sim/sim,75.3
+S02,600.0,sim/sim,120.0,sim/sim,80.0
+S03,360.0,sim/sim,64.0,sim/sim,82.2
+S04,300.0,sim/sim,67.0,sim/sim,77.7
+S05,240.0,sim/parcial,80.0,sim/parcial,66.7
+S06,374.0,sim/nao,79.0,sim/parcial,78.9
+S07,180.0,sim/sim,74.0,sim/sim,58.9
+S08,120.0,sim/sim,120.0,sim/sim,0.0
+S09,169.0,sim/nao,60.0,sim/parcial,64.5
+S10,152.0,sim/sim,60.0,sim/sim,60.5

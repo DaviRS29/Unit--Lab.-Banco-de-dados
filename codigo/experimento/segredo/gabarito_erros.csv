@@ -1,0 +1,11 @@
+id_erro,sintoma,execucao,fonte,tipo,categoria,descricao,onde,alertas_esperados
+1,S05,E01,INMET_A409,unidade_trocada,campo_anulado,"Temperatura exportada em °F por 3 dias; valores acima de 50 são anulados pela validação","arquivo 2020, linhas de 10 a 12/07/2020 (72 h), coluna temp_c",A09
+2,S08,E02,INMET_A409,linhas_duplicadas,silencioso,"Dia 15/03/2021 reenviado no fim do arquivo; destino aceita a duplicação","arquivo 2021, 24 linhas no fim do arquivo",A05;A08
+3,S07,E03,INMET_A409,arquivo_truncado,falha_de_extracao,"Download interrompido em 20/11/2022 13h UTC; última linha cortada é descartada e o resto do ano não chega","arquivo 2022, a partir da linha 7775",A04;A06;A09
+4,S02,E04,INMET_A409,colunas_trocadas,parcialmente_silencioso,"Temperatura e umidade trocadas em dezembro/2023; temperatura >50 anulada, umidade ~27% aceita","arquivo 2023, 744 linhas de dezembro, colunas temp_c e umid_pct",A09;A11
+5,S10,E05,INMET_A409,formato_de_data,linha_descartada,"Agosto/2024 com data DD/MM/AAAA; linhas descartadas como data inválida","arquivo 2024, 744 linhas de agosto",A04;A09
+6,S03,E06,INMET_A409,arquivo_errado,silencioso,"Arquivo de 2024 entregue com o nome de 2025; 2024 entra duas vezes e 2025 não entra","arquivo com nome de 2025 (conteúdo idêntico ao de 2024)",A03;A06;A07
+7,S06,E08,BCB_SGS_432,separador_decimal,linha_descartada,"Resposta com vírgula decimal entre 01/03 e 30/06/2021; valores não numéricos descartados","requisição 01/01/2020 a 31/12/2021, 122 registros",A04;A09
+8,S01,E09,BCB_SGS_432,janela_sobreposta,silencioso,"Janela configurada a partir de 01/07/2021 em vez de 01/01/2022; segundo semestre de 2021 carregado duas vezes","config/execucoes.json, E09 dataInicial",A07
+9,S09,E09,BCB_SGS_432,resposta_parcial,falha_de_extracao,"Timeout na 1ª tentativa; a 2ª devolve só até 30/06/2023 e é aceita","requisição E09, 2ª tentativa",A02;A04;A06
+10,S04,E10,BCB_SGS_432,janela_acima_do_limite,falha_de_extracao,"Janela de 01/01/2014 a 31/10/2026 passa de 10 anos; API responde HTTP 406 e nada é carregado","config/execucoes.json, E10 dataInicial",A01

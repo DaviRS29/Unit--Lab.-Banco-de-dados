@@ -1,0 +1,11 @@
+id_erro,execucao,tipo,categoria,detectado,regras_disparadas,regras_esperadas
+1,E01,unidade_trocada,campo_anulado,sim,A09,A09
+2,E02,linhas_duplicadas,silencioso,sim,A05;A08,A05;A08
+3,E03,arquivo_truncado,falha_de_extracao,sim,A04;A06;A09,A04;A06;A09
+4,E04,colunas_trocadas,parcialmente_silencioso,sim,A09;A11,A09;A11
+5,E05,formato_de_data,linha_descartada,sim,A04;A09,A04;A09
+6,E06,arquivo_errado,silencioso,sim,A03;A06;A07,A03;A06;A07
+7,E08,separador_decimal,linha_descartada,sim,A04;A09,A04;A09
+8,E09,janela_sobreposta,silencioso,sim,A07,A07
+9,E09,resposta_parcial,falha_de_extracao,sim,A02;A04;A06,A02;A04;A06
+10,E10,janela_acima_do_limite,falha_de_extracao,sim,A01,A01

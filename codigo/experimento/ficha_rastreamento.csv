@@ -1,0 +1,21 @@
+rodada,condicao,sintoma,inicio,fim,segundos,execucao_apontada,causa_apontada,acertou_execucao,acertou_causa,consultas,dificuldade_1a5,observacoes
+1,sem,S01,23:53:14,00:05:22,,E09,"janela da E09 começa em 07/2021 e sobrepõe a E08, que vai até 12/2021",sim,sim,3,,com ajuda; recomeçado após instalar o DBeaver
+1,sem,S02,,,600,E04,temperatura e umidade trocadas em dez/2023,sim,sim,,,tempo aproximado (houve pausa); com ajuda
+1,sem,S03,,,360,E06,arquivo com nome de 2025 veio com os dados de 2024 (hash igual ao de 2024),sim,sim,4,,tempo aproximado; roteiro fixo
+1,sem,S04,,,300,E10,janela de 01/01/2014 a 31/10/2026 passa de 10 anos; API recusa a consulta,sim,sim,3,,tempo aproximado informado pelo rastreador; roteiro fixo com a URL; com ajuda
+1,sem,S05,00:44:18,00:48:18,,E01,"temperaturas de ~80 em 10 a 12/07/2020, incompatíveis com Aracaju; descartadas na carga",sim,parcial,3,,roteiro fixo; com ajuda; não chegou a nomear a unidade (°F)
+1,sem,S06,00:48:40,00:54:54,,E08,"dados chegaram na API, mas se perderam na carga; causa não confirmada sem a resposta original",sim,nao,5,,"roteiro fixo; com ajuda; API hoje devolve o valor normal, a resposta original não foi guardada"
+1,sem,S07,00:55:02,,180,E03,CSV de 2022 truncado; última linha cortada em 20/11/2022 13h UTC,sim,sim,2,,roteiro fixo; fim estimado pelo horário do chat (~00:58)
+1,sem,S08,00:59:06,,120,E02,dados duplicados no arquivo de origem de 2021 e ausência de validação de unicidade no ETL,sim,sim,2,,roteiro fixo; fim estimado pelo horário do chat (~01:01)
+1,sem,S09,01:01:24,01:04:13,,E09,falha durante a extração ou carga do segundo semestre de 2023; causa exata não confirmada,sim,nao,3,,roteiro fixo; execução deduzida pela janela no execucoes.json
+1,sem,S10,01:04:13,01:06:45,,E05,agosto/2024 com formato de data diferente no arquivo de origem,sim,sim,3,,roteiro fixo
+2,com,S01,01:10:00,01:13:00,,E09,"janela da E09 sobrepõe a da E08 (07 a 12/2021), alerta A07",sim,sim,2,,roteiro fixo; horas em minutos cheios; inclui ajuste do esquema no DBeaver
+2,com,S02,01:13:00,01:15:00,,E04,temperatura e umidade de dez/2023 provavelmente trocadas (A09 742 campos anulados; A11 umidade 13 a 27%),sim,sim,3,,roteiro fixo; horas em minutos cheios; causa formulada após o fim
+2,com,S03,01:19:56,01:21:00,,E06,E06 recebeu o mesmo conteúdo do arquivo de 2024 da E05; duplicou 2024 e 2025 ficou ausente,sim,sim,2,,roteiro fixo; fim em minuto cheio
+2,com,S04,01:21:00,01:22:07,,E10,E10 falhou: janela acima de 10 anos recusada pela API,sim,sim,1,,roteiro fixo; início = fim do S03 (minuto cheio)
+2,com,S05,01:22:07,01:23:27,,E01,"72 temperaturas fora da faixa física entre 10 e 12/07/2020, anuladas na carga",sim,parcial,1,,roteiro fixo; não nomeou a unidade (°F)
+2,com,S06,01:23:27,01:24:46,,E08,122 registros da Selic descartados na carga da E08,sim,parcial,1,,roteiro fixo; não citou o motivo da rejeição
+2,com,S07,01:24:46,01:26:00,,E03,arquivo CSV de 2022 truncado,sim,sim,1,,"roteiro fixo; fim informado como 01:28, ajustado para 01:26 (horário da mensagem)"
+2,com,S08,01:26:00,01:28:00,,E02,arquivo CSV de 2021 com 24 registros duplicados,sim,sim,1,,"roteiro fixo; fim informado como 01:29, ajustado para 01:28 (horário da mensagem)"
+2,com,S09,01:28:00,01:29:00,,E09,1ª tentativa falhou por timeout; 2ª tentativa com HTTP 200 e 730 registros,sim,parcial,2,,"roteiro fixo; fim informado como 01:32, ajustado para 01:29 (horário da mensagem)"
+2,com,S10,01:29:00,01:30:00,,E05,744 registros de ago/2024 descartados por formato de data incompatível (E05 e E06),sim,sim,1,,"roteiro fixo; fim informado como 01:35, ajustado para 01:30 (horário da mensagem)"

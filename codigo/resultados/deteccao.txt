@@ -1,0 +1,26 @@
+﻿erro  exec  tipo                     detectado regras
+   1  E01   unidade_trocada          sim       A09
+   2  E02   linhas_duplicadas        sim       A05;A08
+   3  E03   arquivo_truncado         sim       A04;A06;A09
+   4  E04   colunas_trocadas         sim       A09;A11
+   5  E05   formato_de_data          sim       A04;A09
+   6  E06   arquivo_errado           sim       A03;A06;A07
+   7  E08   separador_decimal        sim       A04;A09
+   8  E09   janela_sobreposta        sim       A07
+   9  E09   resposta_parcial         sim       A02;A04;A06
+  10  E10   janela_acima_do_limite   sim       A01
+
+Detectados: 10 de 10 (100%)  ->  D:\faculdade\Lab dados\Unidade 2\projeto final\codigo\resultados\deteccao.csv
+
+Outros 11 alertas (anomalias naturais ou efeitos colaterais dos erros):
+  E01 A11 [media] orvalho_min_c: 3 fora de [10,30] (mÝn 9.20, mßx 22.70)
+  E01 A12 [media] Cabeþalho: longitude = -37,05433, cadastro = -37,05444444
+  E01 A12 [media] Cabeþalho: latitude = -10,952413, cadastro = -10,9525
+  E02 A10 [media] 6 colunas com nulos acima do limite: orvalho_min_c 62.6%, umid_min_pct 62.6%, orvalho_max_c 62.5%, temp_orvalh
+  E02 A11 [media] umid_min_pct: 184 fora de [30,100] (mÝn 8.00, mßx 100.00); temp_c: 126 fora de [18,36] (mÝn 19.70, mßx 39.40);
+  E03 A10 [media] 17 colunas com nulos acima do limite: radiacao_kjm2 88.5%, orvalho_max_c 84.8%, orvalho_min_c 84.8%, umid_max_
+  E04 A10 [media] 6 colunas com nulos acima do limite: orvalho_max_c 78.0%, orvalho_min_c 78.0%, umid_min_pct 78.0%, umid_max_pc
+  E06 A04 [alta] Gravadas 8040 de 8760 linhas esperadas (91.8%)
+  E06 A05 [media] Lidas 8784 linhas para 8760 esperadas
+  E06 A09 [alta] 744 linhas descartadas e 0 campos anulados
+  E07 A10 [alta] 17 colunas com nulos acima do limite: orvalho_max_c 100.0%, orvalho_min_c 100.0%, precipitacao_mm 100.0%, pres
